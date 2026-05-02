@@ -1,0 +1,130 @@
+/* پوری اسکرین کا بیک گراؤنڈ */
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('https://i.pinimg.com/originals/cd/22/33/cd2233dc16cf561344f9b02166dceb13.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Arial', sans-serif;
+}
+
+/* سب چیزوں کو درمیان میں لانے کے لیے */
+.main-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: white;
+}
+
+.top-title {
+  font-size: 80px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* شیشے والا کارڈ اثر */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  padding: 40px;
+  width: 400px; /* کارڈ کی چوڑائی فکس کر دی */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.card-app-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+/* فلیکس باکس: لائن اور سرکل کو آمنے سامنے لانے کے لیے */
+
+.progress-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.bar-section {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.status-text {
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+.pink-line-bg {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.pink-line-fill {
+  width: 75%; /* 3/4 کے حساب سے */
+  height: 100%;
+  background-color: #ff4d94;
+  border-radius: 10px;
+}
+
+/* گول سرکل */
+.circle-score {
+  width: 70px;
+  height: 70px;
+  background-color: #ff4d94;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  box-shadow: 0 0 15px rgba(255, 77, 148, 0.4);
+}
+
+/* ان پٹ والا حصہ */
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.main-input {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  padding: 15px 20px;
+  border-radius: 30px;
+  color: white;
+  outline: none;
+}
+
+.main-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.add-button {
+  width: 50px;
+  height: 50px;
+  background-color: #ff4d94;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-button:hover {
+  transform: scale(1.1);
+}
